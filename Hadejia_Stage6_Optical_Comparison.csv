@@ -1,0 +1,8 @@
+system:index,clear_comparison_percent,date,domain_pixels,fn,fp,july_scene_count,offset_days,reference,scene_count,tn,tp,valid,.geo
+0,0.0,2024-08-14,3090634.0,0.0,0.0,12,-3.0,"July non-water to event water; MNDWI > 0; optical proxy, not ground truth",0,0.0,0.0,0.0,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,0.0,2024-08-15,3090634.0,0.0,0.0,12,-2.0,"July non-water to event water; MNDWI > 0; optical proxy, not ground truth",0,0.0,0.0,0.0,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,0.0,2024-08-16,3090634.0,0.0,0.0,12,-1.0,"July non-water to event water; MNDWI > 0; optical proxy, not ground truth",2,0.0,0.0,0.0,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,0.0,2024-08-17,3090634.0,0.0,0.0,12,0.0,"July non-water to event water; MNDWI > 0; optical proxy, not ground truth",0,0.0,0.0,0.0,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,0.0,2024-08-18,3090634.0,0.0,0.0,12,1.0,"July non-water to event water; MNDWI > 0; optical proxy, not ground truth",0,0.0,0.0,0.0,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,0.0,2024-08-19,3090634.0,0.0,0.0,12,2.0,"July non-water to event water; MNDWI > 0; optical proxy, not ground truth",0,0.0,0.0,0.0,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,0.0,2024-08-20,3090634.0,0.0,0.0,12,3.0,"July non-water to event water; MNDWI > 0; optical proxy, not ground truth",0,0.0,0.0,0.0,"{""type"":""MultiPoint"",""coordinates"":[]}"

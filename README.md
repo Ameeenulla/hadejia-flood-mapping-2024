@@ -43,4 +43,3 @@ The maps represent potential inundation, not independently validated flood bound
 ## Tools and data
 
 Google Earth Engine, JavaScript (AI-assisted development), Sentinel-1 GRD, Sentinel-2 SR Harmonized, JRC Global Surface Water v1.4 and SRTM. Source datasets remain subject to their respective terms.
-
